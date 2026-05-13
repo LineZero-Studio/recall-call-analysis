@@ -1,0 +1,1 @@
+export const POST_MEETING_EXTRACTION_PROMPT = `Extract speaker-turn summaries, meeting summary, assumptions, claims, evidence, decisions, tasks, questions, answers, risks, and artifacts. Every claim-like output must reference source evidence. Do not invent unstated facts.`;

@@ -1,0 +1,14 @@
+{
+  email {$CADDY_EMAIL}
+}
+
+{$PUBLIC_DOMAIN} {
+  encode zstd gzip
+
+  @internal path /recall* /api/recall/bots* /api/recall/meetings* /api/recall/health*
+  basic_auth @internal {
+    {$BASIC_AUTH_USER} {$BASIC_AUTH_HASH}
+  }
+
+  reverse_proxy app:3000
+}

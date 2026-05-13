@@ -1,0 +1,13 @@
+.git
+.next
+.local
+node_modules
+coverage
+out
+build
+*.log
+*.pem
+.env*
+!.env.example
+deploy/env.production
+deploy/env.production.local
